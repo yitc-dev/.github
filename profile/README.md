@@ -32,13 +32,21 @@ start the system reminds you to bind an auditor.
 
 ## Releases
 
+**v2.33.0** — released 2026-11-27. Fixes and new behaviour, made since v2.32.0 and listed in its signed
+release notes — the middle digit changed, so read those notes before updating; an install of v2.32.0
+updates with the steps they give under «Updating from the previous release». Pinned installs: the
+`quiesce` verb is retired; `task test --run`, `audit pre|post` and `land` take `--detach` with a
+bounded `task wait`; a standing-consent entry may name a token file, so its post goes by the REST API
+when `gh` is absent. Signed; verify against the trust anchor
+`SHA256:fxSmnOxwlztBxmGq5ckGI+Xg9XKMfE33WBXeCnrhikY` below. This is the install target.
+
 **v2.32.0** — released 2026-11-21. Fixes and new behaviour, made since v2.31.0 and listed in its signed
 release notes — the middle digit changed, so read those notes before updating; an install of v2.31.0
 updates with the steps they give under «Updating from the previous release». Pinned installs: on a host
 that runs several projects, heavy verify runs now start in the order they waited and only when measured
 free threads and memory allow, so a run may wait for a slot before it starts; a second audit pre or audit
 post on a task whose audit is still running is refused. Signed; verify against the trust anchor
-`SHA256:fxSmnOxwlztBxmGq5ckGI+Xg9XKMfE33WBXeCnrhikY` below. This is the install target.
+`SHA256:fxSmnOxwlztBxmGq5ckGI+Xg9XKMfE33WBXeCnrhikY` below.
 
 **v2.31.0** — released 2026-11-18. Fixes and new behaviour, made since v2.30.0 and listed in its signed
 release notes — the middle digit changed, so read those notes before updating; an install of v2.30.0
