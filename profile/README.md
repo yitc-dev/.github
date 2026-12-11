@@ -32,13 +32,21 @@ start the system reminds you to bind an auditor.
 
 ## Releases
 
+**v2.34.0** — released 2026-12-11. Fixes and new behaviour, made since v2.33.0 and listed in its signed
+release notes — the middle digit changed, so read those notes before updating; an install of v2.33.0
+updates with the steps they give under «Updating from the previous release». Pinned installs:
+`land --detach` returns its attempt handle before any admission wait; a dispatched worker's scratch
+root is kept until its session ends; a verify layer's docker stack is removed on every exit path.
+Signed; verify against the trust anchor
+`SHA256:fxSmnOxwlztBxmGq5ckGI+Xg9XKMfE33WBXeCnrhikY` below. This is the install target.
+
 **v2.33.0** — released 2026-11-27. Fixes and new behaviour, made since v2.32.0 and listed in its signed
 release notes — the middle digit changed, so read those notes before updating; an install of v2.32.0
 updates with the steps they give under «Updating from the previous release». Pinned installs: the
 `quiesce` verb is retired; `task test --run`, `audit pre|post` and `land` take `--detach` with a
 bounded `task wait`; a standing-consent entry may name a token file, so its post goes by the REST API
 when `gh` is absent. Signed; verify against the trust anchor
-`SHA256:fxSmnOxwlztBxmGq5ckGI+Xg9XKMfE33WBXeCnrhikY` below. This is the install target.
+`SHA256:fxSmnOxwlztBxmGq5ckGI+Xg9XKMfE33WBXeCnrhikY` below.
 
 **v2.32.0** — released 2026-11-21. Fixes and new behaviour, made since v2.31.0 and listed in its signed
 release notes — the middle digit changed, so read those notes before updating; an install of v2.31.0
